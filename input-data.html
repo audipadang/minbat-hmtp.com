@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Data - HMTP</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-content">
+        <a href="index.html" class="logo">
+          <img src="logo hmtpp.jpeg" alt="HMTP Logo" class="logo-img">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html#beranda">Beranda</a></li>
+          <li><a href="pengurus.html">Pengurus</a></li>
+          <li><a href="proker.html">Program</a></li>
+          <li><a href="dokumentasi.html">Dokumentasi</a></li>
+          <li><a href="input-data.html">Input Data</a></li>
+          <li><a href="data-output.html">Data Output</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Input Data HMTP</h1>
+      <p>Masukkan data kegiatan, foto, dan dokumentasi HMTP</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+
+      <div class="section-header fade-in">
+        <h2>Form Input Data</h2>
+        <p>Isi form berikut untuk menyimpan data kegiatan HMTP.</p>
+      </div>
+
+      <div class="card fade-in" style="max-width: 800px; margin: 0 auto 4rem;">
+        <form id="input-form">
+          <div class="form-group">
+            <label for="input-title">Judul</label>
+            <input type="text" id="input-title" placeholder="Contoh: Seminar Nasional 2024" required>
+          </div>
+          <div class="form-group">
+            <label for="input-kegiatan">Kegiatan</label>
+            <select id="input-kegiatan">
+              <option value="Seminar">Seminar</option>
+              <option value="Workshop">Workshop</option>
+              <option value="Lomba">Lomba</option>
+              <option value="Kunjungan">Kunjungan</option>
+              <option value="Pengabdian">Pengabdian Masyarakat</option>
+              <option value="Olahraga">Olahraga</option>
+              <option value="Seni">Seni & Budaya</option>
+              <option value="Lainnya">Lainnya</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Foto</label>
+            <input type="file" id="input-image" accept="image/*">
+            <small style="color: var(--text-light);">Klik untuk memilih foto dari perangkat Anda.</small>
+            <div id="image-preview" style="margin-top: 1rem; display: none;">
+              <img id="preview-img" style="max-width: 100%; max-height: 250px; border-radius: 12px; box-shadow: var(--shadow);">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="input-desc">Deskripsi</label>
+            <textarea id="input-desc" placeholder="Jelaskan detail kegiatan..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="input-date">Tanggal</label>
+            <input type="date" id="input-date" required>
+          </div>
+          <div style="text-align: center; margin-top: 2rem;">
+            <button type="submit" class="btn">Simpan Data</button>
+            <button type="button" class="btn btn-secondary" onclick="resetForm()" style="margin-left: 1rem;">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p>HMTP - Himpunan Mahasiswa Teknologi Pertambangan</p>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="pengurus.html">Pengurus</a>
+        <a href="proker.html">Program</a>
+        <a href="dokumentasi.html">Dokumentasi</a>
+        <a href="input-data.html">Input Data</a>
+        <a href="data-output.html">Data Output</a>
+      </div>
+      <p class="copyright">&copy; 2026 HMTP. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/db-kegiatan.js"></script>
+  <script src="js/input-data.js"></script>
+</body>
+</html>

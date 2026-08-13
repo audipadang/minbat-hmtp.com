@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dokumentasi - HMTP</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-content">
+        <a href="index.html" class="logo">
+          <img src="logo hmtpp.jpeg" alt="HMTP Logo" class="logo-img">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html#beranda">Beranda</a></li>
+          <li><a href="pengurus.html">Pengurus</a></li>
+          <li><a href="proker.html">Program</a></li>
+          <li><a href="dokumentasi.html">Dokumentasi</a></li>
+          <li><a href="input-data.html">Input Data</a></li>
+          <li><a href="data-output.html">Data Output</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Dokumentasi Kegiatan</h1>
+      <p>Unggah foto dokumentasi kegiatan HMTP</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div style="text-align: center; margin: 2rem 0 3rem;">
+        <button class="btn" onclick="document.getElementById('doc-image').click()" style="font-size: 1.1rem; padding: 1rem 2.5rem;">
+          📸 Unggah Foto
+        </button>
+        <input type="file" id="doc-image" accept="image/*" style="display: none;" onchange="handleUpload(this)">
+      </div>
+
+      <div class="section-header fade-in">
+        <h2>Galeri Dokumentasi</h2>
+        <p>Foto-foto kegiatan HMTP yang telah diunggah.</p>
+      </div>
+      <div id="dokumentasi-container"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p>HMTP - Himpunan Mahasiswa Teknologi Pertambangan</p>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="pengurus.html">Pengurus</a>
+        <a href="proker.html">Program</a>
+        <a href="dokumentasi.html">Dokumentasi</a>
+        <a href="input-data.html">Input Data</a>
+        <a href="data-output.html">Data Output</a>
+      </div>
+      <p class="copyright">&copy; 2026 HMTP. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/db-dokumentasi.js"></script>
+  <script src="js/dokumentasi.js"></script>
+</body>
+</html>
